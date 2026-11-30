@@ -70,24 +70,6 @@ Incident trends
 High-risk zones
 Route comparisons
 Data freshness indicators
-🏗️ System Architecture
-Frontend (React + TypeScript + Leaflet)
-                │
-                ▼
-        FastAPI Backend
-                │
-    ┌───────────┼───────────┐
-    ▼           ▼           ▼
-
-Risk      Routing      Geospatial
-Engine     Engine      Processing
-
-    ▼           ▼           ▼
-
- Rainfall   NetworkX   GeoPandas
- Elevation  Dijkstra   Shapely
- History    A*         Rasterio
- Incidents
 
 🛠️ Tech Stack
 Frontend
@@ -118,35 +100,6 @@ Visualization
 Plotly
 Pandas
 NumPy
-📂 Project Structure
-AQUAINTEL_AI/
-
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── maps/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── charts/
-│
-├── backend/
-│   ├── app/
-│   │   ├── api/
-│   │   ├── risk_engine/
-│   │   ├── routing_engine/
-│   │   └── geospatial/
-│
-├── data/
-│   ├── roads/
-│   ├── rainfall/
-│   ├── elevation/
-│   ├── incidents/
-│   └── historical_floods/
-│
-├── docs/
-├── research/
-├── presentation/
-└── README.md
 
 🎯 Project Objectives
 Analyze flood susceptibility using environmental indicators.
@@ -193,9 +146,11 @@ The platform does not:
 
 ❌ Operate as an official emergency warning system
 
-👨‍💻 Developer
+👨‍💻 Developers
 
-AquaIntel AI
+VIBHU PARMAR
+HARVEER GREWAL
+DEVANSH CHANDAN
 
 ClimateTech • GIS • Artificial Intelligence • Geospatial Intelligence
 
