@@ -1,5 +1,3 @@
-For GitHub, you want a README that looks professional, modern, and recruiter/judge-worthy, not overly flashy. Here's a polished GitHub-ready version:
-
 🌊 AquaIntel AI
 See the Risk Before You Reach It.
 
